@@ -6,7 +6,7 @@ import subprocess
 import sys
 
 ROOT = Path(__file__).resolve().parents[1]
-REMOTE = 'https://github.com/hyunter777/pixel-vfx-maker.git'
+REMOTE = 'https://github.com/hyunter777/pixel-vfx-maker-doc.git'
 
 
 def git(folder, *args):
@@ -26,7 +26,7 @@ def main():
     if (git(ROOT, 'remote', 'get-url', '--all', 'origin') != REMOTE or
             git(ROOT, 'remote', 'get-url', '--push', '--all', 'origin') != REMOTE):
         raise ValueError('Unexpected origin; refusing deployment.')
-    visibility = subprocess.check_output(['gh', 'api', 'repos/hyunter777/pixel-vfx-maker', '--jq', '.private'], text=True, encoding='utf-8').strip()
+    visibility = subprocess.check_output(['gh', 'api', 'repos/hyunter777/pixel-vfx-maker-doc', '--jq', '.private'], text=True, encoding='utf-8').strip()
     if visibility != 'false':
         raise ValueError('Expected the approved PUBLIC documentation repository.')
     subprocess.run([sys.executable, str(ROOT / 'scripts/check_content.py'), '--history'], check=True)

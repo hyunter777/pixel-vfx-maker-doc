@@ -1,7 +1,7 @@
 site_name: Pixel VFX Maker
 site_description: English manual and runtime API guide for the Unity pixel effect authoring tool.
-site_url: https://hyunter777.github.io/pixel-vfx-maker/
-repo_url: https://github.com/hyunter777/pixel-vfx-maker
+site_url: https://hyunter777.github.io/pixel-vfx-maker-doc/
+repo_url: https://github.com/hyunter777/pixel-vfx-maker-doc
 edit_uri: ''
 extra:
   social:
@@ -9,7 +9,7 @@ extra:
       link: https://www.flycat.co.kr
       name: FlyCat
     - icon: fontawesome/brands/github
-      link: https://github.com/hyunter777/pixel-vfx-maker/discussions/categories/q-a
+      link: https://github.com/hyunter777/pixel-vfx-maker-doc/discussions/categories/q-a
       name: Q&A
 copyright: Copyright © 2026 FlyCat
 docs_dir: docs/en

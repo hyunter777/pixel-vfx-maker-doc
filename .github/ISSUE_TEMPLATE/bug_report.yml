@@ -5,7 +5,7 @@ body:
   - type: markdown
     attributes:
       value: |
-        For usage questions, use [Q&A](https://github.com/hyunter777/pixel-vfx-maker/discussions/categories/q-a).
+        For usage questions, use [Q&A](https://github.com/hyunter777/pixel-vfx-maker-doc/discussions/categories/q-a).
         This is a public form. Do not attach the purchased package, source code, paid assets, fonts, credentials or private information.
   - type: input
     id: product-version

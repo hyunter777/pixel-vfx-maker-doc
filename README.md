@@ -2,11 +2,11 @@
 
 English manual, runtime API guide and public support resources for **Pixel VFX Maker**, a pixel effect authoring tool for Unity.
 
-- Documentation: https://hyunter777.github.io/pixel-vfx-maker/
-- Quick start: https://hyunter777.github.io/pixel-vfx-maker/quick-start/
-- Runtime and export API: https://hyunter777.github.io/pixel-vfx-maker/runtime/
-- Q&A: https://github.com/hyunter777/pixel-vfx-maker/discussions/categories/q-a
-- Bug reports: https://github.com/hyunter777/pixel-vfx-maker/issues
+- Documentation: https://hyunter777.github.io/pixel-vfx-maker-doc/
+- Quick start: https://hyunter777.github.io/pixel-vfx-maker-doc/quick-start/
+- Runtime and export API: https://hyunter777.github.io/pixel-vfx-maker-doc/runtime/
+- Q&A: https://github.com/hyunter777/pixel-vfx-maker-doc/discussions/categories/q-a
+- Bug reports: https://github.com/hyunter777/pixel-vfx-maker-doc/issues
 - Publisher website: https://www.flycat.co.kr
 
 This repository contains documentation, support templates and documentation screenshots. The Unity project, product implementation, packages, paid assets and font files are excluded. The API guide is maintained prose with usage examples; building it does not require Unity or product source.
@@ -30,7 +30,7 @@ See [SUPPORT.md](SUPPORT.md). Use Q&A for usage questions and Issues for reprodu
 
 ## Publication
 
-**Prepared locally; publication awaits publisher approval.** The links above are intended destinations; a local build does not prove that they are online. Repository rename/create, visibility, push, Pages, Homepage and Discussions changes require that approval. The source repository's publishing script contains the sequence and uses a separate documentation-only repository; never deploy the Unity repository.
+**Prepared locally; publication awaits publisher approval.** The links above are intended destinations; a local build does not prove that they are online. Creation and publication of `hyunter777/pixel-vfx-maker-doc`, Pages, Homepage and Discussions changes require that approval. The private source repository remains `hyunter777/pixel-vfx-maker`; its name and origin are unchanged. The source repository's publishing script contains the sequence and uses a separate documentation-only repository; never deploy the Unity repository.
 
 The intended Pages source is **`gh-pages` at `/`**, with Homepage set to the documentation URL. `deployment/pages-workflow.yml` is a dormant manual workflow template kept outside `.github/workflows`. Do not activate it before approval. `deployment/welcome.md` is the prepared Discussions announcement. The public repository does not contain the private repository administration script.
 

@@ -2,9 +2,9 @@
 
 ## Support
 
-- Documentation: <https://hyunter777.github.io/pixel-vfx-maker/>
-- Q&A: <https://github.com/hyunter777/pixel-vfx-maker/discussions/categories/q-a>
-- Bug reports: <https://github.com/hyunter777/pixel-vfx-maker/issues>
+- Documentation: <https://hyunter777.github.io/pixel-vfx-maker-doc/>
+- Q&A: <https://github.com/hyunter777/pixel-vfx-maker-doc/discussions/categories/q-a>
+- Bug reports: <https://github.com/hyunter777/pixel-vfx-maker-doc/issues>
 - Publisher website: <https://www.flycat.co.kr>
 - Email: <hyunter@flycat.co.kr>
 

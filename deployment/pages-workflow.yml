@@ -26,7 +26,7 @@ jobs:
         run: |
           git config --global user.name 'github-actions[bot]'
           git config --global user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git remote set-url origin https://github.com/hyunter777/pixel-vfx-maker.git
+          git remote set-url origin https://github.com/hyunter777/pixel-vfx-maker-doc.git
           git pull --rebase --autostash origin main
           python scripts/deploy_pages.py --approved
 # Pages/Homepage and Discussions are configured separately, once, after approval.
