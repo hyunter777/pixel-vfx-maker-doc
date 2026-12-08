@@ -1,5 +1,14 @@
 # Release notes
 
+## 1.1.0 (2026-12-08)
+
+- New: event markers. Add named markers such as "hit" on the timeline. They stay on the same moment of the effect when you change a layer's start, time scale or offset, or the document fps.
+- Sheet export now writes markers to the JSON `events` list.
+- VfxPlayer now fires markers too, with the same On Event and EventFired callbacks as VfxSheetPlayer.
+- Fixed: keyboard shortcuts now work right after opening the window, clicking the timeline or preview, or pressing Enter in a field, and Space no longer presses the last clicked button again.
+- Fixed: the Loop and Flip X switches and long paths in the Open menu now display correctly in the Editor window.
+- Existing documents open unchanged.
+
 ## 2026-11-04
 
 - Removed the superseded uGUI authoring screen, widgets, scene builders and capture tools after the documented UI Toolkit migration. Session, adapters and game playback samples remain.

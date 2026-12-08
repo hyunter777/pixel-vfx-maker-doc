@@ -33,7 +33,7 @@ Both players share Play On Awake, Source/Once/Loop, Time Scale, unscaled time, P
 
 Core one-shot samples are `[0, duration)`. Exported AnimationClips use one discrete key per frame and retain the final sprite for one frame, giving `frameCount / fps` clip length. For fractional document durations, this frame-grid clip length can differ from the source duration by less than one frame.
 
-The Core exporter currently emits an empty events array. VfxSheetPlayer supports optional metadata markers; RuntimePlayers includes examples. `EventFired(VfxSheetEvent)` supplies name/frame/data; Inspector `On Event(string)` receives the name. Seeking is silent. See [Samples](samples.md) for marker behavior.
+From version 1.1.0, export writes timeline event markers to `events` in the `.sheet.json` file, and `VfxPlayer` and `VfxSheetPlayer` fire them on the same frames and in the same order. Markers on a hidden layer or outside the layer's span do not fire and are not exported. AnimationClips do not contain markers. Lite 1.0.0 has no timeline markers. `EventFired(VfxSheetEvent)` supplies name/frame/data; Inspector `On Event(string)` receives the name. Seeking is silent. See [Samples](samples.md) for marker behavior.
 
 ## Editor export API
 
